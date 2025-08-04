@@ -117,3 +117,23 @@ UI 및 스타일 파일 추가/업데이트
 - feature: 새로운 기능 개발을 위한 브랜치.
 - release: 배포 준비 중인 브랜치.
 - hotfix: 긴급 수정이 필요한 버그를 처리하는 브랜치.
+
+<h1>2. Code</h1>
+<h2>2.1 Code 컨벤션</h2>
+<hr>
+
+JS, TS | camelCase | userName, getUserInfo | ✅ 변수명, 함수명 (JS 기본 스타일)
+-- | -- | -- | --
+
+
+
+<h1>3. File</h1>
+<h2>3.1 <strong>File Naming</strong></h2>
+<hr>
+<ul>
+<li>컴포넌트만 대문자 나머지 소문자</li>
+<li>파일 네이밍은 <code>snake_case</code> 로 작성한다.
+ex ) main_banner_xl_01.webp</li>
+<li>className과 id명 또한 <code>snake_case</code>로 작성한다.</li>
+</ul>
+<!-- notionvc: 54f6c5c8-98fc-49cc-a0bb-25b221ff85c6 -->
