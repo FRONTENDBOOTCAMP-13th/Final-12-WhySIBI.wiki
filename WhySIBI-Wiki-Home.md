@@ -118,18 +118,16 @@ UI 및 스타일 파일 추가/업데이트
 - release: 배포 준비 중인 브랜치.
 - hotfix: 긴급 수정이 필요한 버그를 처리하는 브랜치.
 
-<h1>2. Code</h1>
-<h2>2.1 Code 컨벤션</h2>
-<hr>
+<h2>2. Code</h2>
+<h3>2.1 Code 컨벤션</h3>
 
 JS, TS | camelCase | userName, getUserInfo | ✅ 변수명, 함수명 (JS 기본 스타일)
 -- | -- | -- | --
 
 
 
-<h1>3. File</h1>
-<h2>3.1 <strong>File Naming</strong></h2>
-<hr>
+<h2>3. File</h2>
+<h3>3.1 <strong>File Naming</strong></h3>
 <ul>
 <li>컴포넌트만 대문자 나머지 소문자</li>
 <li>파일 네이밍은 <code>snake_case</code> 로 작성한다.
