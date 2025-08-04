@@ -14,6 +14,8 @@
 ⦁ 공지 및 규칙 <br/>
 ⦁ 프로젝트 일정 <br/>
 
+컨벤션 및 자세한 일정은 노션 에도 정리되어 있습니다.
+
 <br/>
 
 #  📑 문서 컨벤션 | Convention<br/>
@@ -135,3 +137,4 @@ ex ) main_banner_xl_01.webp</li>
 <li>className과 id명 또한 <code>snake_case</code>로 작성한다.</li>
 </ul>
 <!-- notionvc: 54f6c5c8-98fc-49cc-a0bb-25b221ff85c6 -->
+
