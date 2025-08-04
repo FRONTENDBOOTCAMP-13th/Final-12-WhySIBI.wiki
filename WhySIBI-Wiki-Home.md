@@ -108,8 +108,6 @@ UI 및 스타일 파일 추가/업데이트
 ```
 ## 1.2 Git Branch
 
----
-
 ### **feature/이슈번호-기능/ 해당 개발자 이름**
 
 **ex ) `feature/2-login/yujin`**
