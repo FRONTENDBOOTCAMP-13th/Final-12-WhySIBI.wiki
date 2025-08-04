@@ -10,11 +10,11 @@
 프로젝트 기능 및 상세 정보는 `Readme`를 참고해 주시기 바랍니다. <br/>
 </div>
 
+데일리스크럼 및 자세한 컨벤션은 [![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/12-22973873401a808d8008f3b17ddf0ca8) 에도 정리되어 있습니다.
+
 ⦁ 문서 컨벤션 <br/>
 ⦁ 공지 및 규칙 <br/>
 ⦁ 프로젝트 일정 <br/>
-
-컨벤션 및 자세한 일정은 [![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/12-22973873401a808d8008f3b17ddf0ca8) 에도 정리되어 있습니다.
 
 <br/>
 
