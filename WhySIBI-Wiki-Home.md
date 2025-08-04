@@ -13,5 +13,5 @@
 ⦁ 공지 및 규칙 <br/>
 ⦁ 프로젝트 일정 <br/>
 
-## 📑 문서 컨벤션 | convention<br/>
+## 📑 문서 컨벤션 | Convention<br/>
 
